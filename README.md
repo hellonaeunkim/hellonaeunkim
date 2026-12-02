@@ -67,10 +67,10 @@
 </div>
 
 
+- [[프로그래머스 / Python] Lv.2 올바른 괄호](https://annovation.tistory.com/586)
 - [[정신의학과 인공지능(AI)] 정신질환의 진단부터 치료, 예측, 그리고 미래까지](https://annovation.tistory.com/585)
 - [[chatbot] plan-it 프로젝트 챗봇 초기 구조](https://annovation.tistory.com/584)
 - [[리팩토링] Spring AI 1.0.0-M6 &rarr; 1.1.8 업그레이드](https://annovation.tistory.com/579)
 - [[리팩토링] 재고 API - (4) DB 인덱스 및 캐싱](https://annovation.tistory.com/567)
-- [[리팩토링] 재고 API - (3) 동시성 처리 최적화](https://annovation.tistory.com/566)
 
 </div>
