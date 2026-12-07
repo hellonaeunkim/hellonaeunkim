@@ -67,10 +67,10 @@
 </div>
 
 
+- [[LLM Deep Dive #02] 토큰화(Tokenization) : BPE, 임베딩 및 신경망 가중치의 이해](https://annovation.tistory.com/590)
 - [[LLM Deep Dive #01] 사전학습 데이터(Pretraining Data)의 개념과 전처리 과정](https://annovation.tistory.com/589)
 - [[자료구조 / Python] Counter : 원소의 빈도 계산](https://annovation.tistory.com/587)
 - [[프로그래머스 / Python] Lv.2 올바른 괄호](https://annovation.tistory.com/586)
 - [[정신의학과 인공지능(AI)] 정신질환의 진단부터 치료, 예측, 그리고 미래까지](https://annovation.tistory.com/585)
-- [[chatbot] plan-it 프로젝트 챗봇 초기 구조](https://annovation.tistory.com/584)
 
 </div>
