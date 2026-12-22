@@ -14,7 +14,7 @@
 
 ### ☁️ Mental Wellness `구상 중`
 
----
+<p align="center">·　·　·</p>
 
 ### 📦 HubEleven
 
@@ -34,7 +34,7 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 <a href="https://github.com/hellonaeunkim/hub-eleven/blob/dev/product/load-test/README.md">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/566">Blog ↗</a>
 
----
+<p align="center">·　·　·</p>
 
 ### ✈️ Plan-it
 
@@ -54,7 +54,7 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 <a href="https://github.com/hellonaeunkim/plan-it/tree/develop/docs/ai-chatbot">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/584">Blog ↗</a>
 
----
+<p align="center">·　·　·</p>
 
 ### 🧩 Block-server
 
