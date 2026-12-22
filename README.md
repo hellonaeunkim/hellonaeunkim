@@ -96,6 +96,6 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 <h2 align="center">🏅 Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&amp;layout=compact&amp;hide_border=true&amp;card_width=400" width="400" height="200" alt="Most Used Languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&amp;layout=compact&amp;hide_border=true&amp;card_width=330&amp;langs_count=6" width="400" height="200" alt="Most Used Languages">
   <a href="https://github.com/devxb/gitanimals"><img src="https://render.gitanimals.org/farms/hellonaeunkim" width="400" height="200" alt="GitAnimals"></a>
 </p>
