@@ -83,8 +83,6 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📕 Latest Blog Posts </h2>
 </div>
 
-<table align="center"><tr><td align="left">
-
 <!-- BLOG-POST-LIST:START -->
 - [[LLM Deep Dive #02] 토큰화(Tokenization) : BPE, 임베딩 및 신경망 가중치의 이해](https://annovation.tistory.com/590)
 - [[LLM Deep Dive #01] 사전학습 데이터(Pretraining Data)의 개념과 전처리 과정](https://annovation.tistory.com/589)
@@ -92,8 +90,6 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 - [[chatbot] plan-it 프로젝트 챗봇 초기 구조](https://annovation.tistory.com/584)
 - [[리팩토링] Spring AI 1.0.0-M6 &rarr; 1.1.8 업그레이드](https://annovation.tistory.com/579)
 <!-- BLOG-POST-LIST:END -->
-
-</td></tr></table>
 
 <br>
 
@@ -106,11 +102,12 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 <br>
 
 <div align= "center">
+<h2>🐰 GitAnimals</h2>
 <a href="https://github.com/devxb/gitanimals">
 <img
   src="https://render.gitanimals.org/farms/hellonaeunkim"
-  width="450"
-  height="225"
+  width="600"
+  height="300"
 />
 </a>
  </div>
