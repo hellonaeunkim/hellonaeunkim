@@ -8,11 +8,14 @@
 </a>
  </div>
 
-<h2 align="center">Building technology with empathy</h2>
+<p align="center">
+  <img src="./building-with-empathy.svg" width="680" alt="Building technology with empathy">
+</p>
+
 <p align="center"><strong>사람의 마음을 이해하고, 기술로 더 나은 일상을 만들고 싶은 개발자 김나은입니다.</strong></p>
-<p>🌱 심리상담을 공부했던 경험을 바탕으로 백엔드와 AI 기술을 활용한 <b>정서적 지원 서비스</b>에 관심을 가지고 있습니다.</p>
-<p>💭 사람의 감정과 행동을 이해하는 데 관심이 있으며, 이를 기술로 풀어내는 방법을 고민합니다.</p>
-<p>💻 <b>Java와 Spring Boot</b>를 기반으로 안정적이고 효율적인 백엔드 서비스를 개발하며, 최근에는 AI를 활용한 개인 맞춤형 서비스로 관심 영역을 넓혀가고 있습니다.</p>
+<p align="center">🌱 심리상담을 공부했던 경험을 바탕으로<br>백엔드와 AI 기술을 활용한 <b>정서적 지원 서비스</b>에 관심을 가지고 있습니다.</p>
+<p align="center">💭 사람의 감정과 행동을 이해하는 데 관심이 있으며,<br>이를 기술로 풀어내는 방법을 고민합니다.</p>
+<p align="center">💻 <b>Java와 Spring Boot</b>를 기반으로 안정적이고 효율적인 백엔드 서비스를 개발하며,<br>최근에는 AI를 활용한 개인 맞춤형 서비스로 관심 영역을 넓혀가고 있습니다.</p>
 <p align="center">기술을 통해 누군가의 일상에 작은 위로와 긍정적인 변화를 더하고 싶습니다. ♡</p>
 
 <br>
@@ -79,10 +82,10 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-- <b>Languages</b> : Java, Python, Kotlin
-- <b>Backend &amp; Infra</b> : Spring Boot, Docker
-- <b>Data Stores</b> : MySQL, PostgreSQL, Redis
-- <b>Tools</b> : GitHub, IntelliJ IDEA, ChatGPT, Claude
+<p align="center"><b>Languages</b> : Java, Python, Kotlin</p>
+<p align="center"><b>Backend &amp; Infra</b> : Spring Boot, Docker</p>
+<p align="center"><b>Data Stores</b> : MySQL, PostgreSQL, Redis</p>
+<p align="center"><b>Tools</b> : GitHub, IntelliJ IDEA, ChatGPT, Claude</p>
 
 <br>
 
@@ -98,6 +101,8 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📕 Latest Blog Posts </h2>
 </div>
 
+<table align="center"><tr><td align="left">
+
 <!-- BLOG-POST-LIST:START -->
 - [[LLM Deep Dive #02] 토큰화(Tokenization) : BPE, 임베딩 및 신경망 가중치의 이해](https://annovation.tistory.com/590)
 - [[LLM Deep Dive #01] 사전학습 데이터(Pretraining Data)의 개념과 전처리 과정](https://annovation.tistory.com/589)
@@ -105,3 +110,5 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 - [[chatbot] plan-it 프로젝트 챗봇 초기 구조](https://annovation.tistory.com/584)
 - [[리팩토링] Spring AI 1.0.0-M6 &rarr; 1.1.8 업그레이드](https://annovation.tistory.com/579)
 <!-- BLOG-POST-LIST:END -->
+
+</td></tr></table>

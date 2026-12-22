@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="132" viewBox="0 0 680 132" role="img" aria-labelledby="title">
+<title id="title">Building technology with empathy</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ebf5ff"/></linearGradient>
+<path id="puff" d="M79 104C28 104 29 45 82 48C94 19 128 16 150 34Q184 5 224 27Q261 4 300 25Q344 -4 383 24Q424 3 460 30Q506 5 538 37Q585 14 603 48C656 49 652 106 603 104Q575 121 544 108Q507 130 468 109Q424 129 391 110Q340 134 299 110Q256 129 222 108Q180 128 148 108Q105 122 79 104Z"/>
+<path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10Z"/>
+</defs>
+<use href="#puff" y="4" fill="#cce5fc"/>
+<use href="#puff" fill="url(#sky)" stroke="#a9ceef" stroke-width="2"/>
+<g fill="#ffce6a"><use href="#star" x="39" y="34"/><use href="#star" x="643" y="98"/><use href="#star" transform="translate(552 27) scale(.7)"/></g>
+<g fill="#94bfea"><use href="#star" transform="translate(21 83) scale(.66)"/><use href="#star" transform="translate(657 55) scale(.6)"/><circle cx="627" cy="29" r="3"/><circle cx="57" cy="23" r="2.5"/></g>
+<g transform="translate(35 29) scale(1.22)">
+<path d="M29 49a10 10 0 0 1 0-20 15 15 0 0 1 29 1 10 10 0 0 1-1 19Z" fill="white" stroke="#77a7d7" stroke-width="1.6"/>
+<path d="M37 36v2m12-2v2m-9 3q3 4 6 0" fill="none" stroke="#426589" stroke-width="2" stroke-linecap="round"/>
+<path d="M31 41h4m16 0h4" stroke="#ffb6c9" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M480 85Q537 80 594 85" fill="none" stroke="#fac6d7" stroke-width="5" stroke-linecap="round"/>
+<text x="361" y="78" text-anchor="middle" textLength="465" lengthAdjust="spacingAndGlyphs" font-family="Arial Rounded MT Bold,Trebuchet MS,Arial,sans-serif" font-size="28" font-weight="bold" fill="#304e72">Building technology with <tspan fill="#496eb2">empathy</tspan></text>
+<path d="M615 76C610 71 599 65 604 59Q609 54 615 61Q621 54 626 59C631 65 620 71 615 76Z" fill="#f6a7c2"/>
+</svg>
