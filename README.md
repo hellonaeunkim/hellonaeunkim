@@ -1,5 +1,3 @@
-
-
 <div align= "center">
 <a href="https://github.com/devxb/gitanimals">
 <img
@@ -10,52 +8,62 @@
 </a>
  </div>
 
+<h2 align="center">🚀 Projects</h2>
+
+### 📦 HubEleven
+
+**허브 간 배송과 상품 재고를 관리하는 물류 서비스**
+
+- <b>Redisson 분산 락</b> : 상품별 재고 차감 시 락 획득을 회당 최대 3초씩 총 3회 시도
+- <b>재고 정합성 검증</b> : 동일 상품에 차감 요청 100건을 동시에 보내 초과 판매 0건 확인
+- <b>처리량 개선</b> : 락 범위를 줄여 초당 성공 처리량 151.60건 → 166.53건(9.85% 증가)
+
+<details><summary>측정 조건</summary>
+
+k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 각 3회 측정한 중앙값
+
+</details>
+
+<a href="https://github.com/hellonaeunkim/hub-eleven/blob/dev/product/load-test/README.md">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/566">Blog ↗</a>
+
+---
+
+### ✈️ Plan-it
+
+**여행 일정을 짜고 내 일정에 대해 질문할 수 있는 서비스**
+
+- <b>LLM 여행 챗봇</b> : DB에서 조회한 사용자 일정과 대화 기록을 프롬프트에 주입
+- <b>컨텍스트 제한</b> : 6번째 입력량이 첫 요청의 1.98배로 늘어 가까운 일정 3개와 최근 대화 3턴만 전달
+- <b>입력 토큰 절감</b> : 컨텍스트 제한과 답변 규칙 조정으로 11,551개 → 9,712개(15.92% 감소)
+
+<details><summary>측정 조건</summary>
+
+동일 모델과 일정 데이터로 평가 요청 12개를 변경 전후 한 번씩 실행한 결과
+
+</details>
+
+<a href="https://github.com/hellonaeunkim/plan-it/tree/develop/docs/ai-chatbot">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/584">Blog ↗</a>
+
+---
+
+### 🧩 Block-server
+
+**블록 단위로 문서를 편집하는 협업 서비스**
+
+- <b>버전 기반 동시성 제어</b> : 편집 요청의 버전과 현재 문서 버전이 다르면 409 Conflict 반환
+- <b>하네스 엔지니어링</b> : Codex로 구현하기 전에 작업 범위와 테스트 조건을 정하고 실행 계획 검토
+- <b>Bulk Update</b> : 상위 문서와 하위 문서의 삭제 상태를 UPDATE 한 번으로 일괄 변경
+
+<a href="https://github.com/jho951/service-editor/tree/main/docs">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/545">Blog ↗</a>
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+- <b>Languages</b> Java, Python, Kotlin
+- <b>Backend &amp; Infra</b> Spring Boot, Docker
+- <b>Data Stores</b> MySQL, PostgreSQL, Redis
+- <b>Tools</b> GitHub, IntelliJ IDEA, ChatGPT, Claude
+
 <div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 💻 Languages </h2> <br>
-    <div style="margin: 0 auto; text-align: center;" align= "center">
-          <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white">
-          <img src="https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white"/>
-          <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white">
-          <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white">
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white">
-          </div>
-    </div>
-
-   <div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🖼️ Frameworks </h2> <br>
-    <div style="margin: 0 auto; text-align: center;" align= "center">
-          <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white">
-          <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-          <img src="https://img.shields.io/badge/springsecurity-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white">
-          <img src="https://img.shields.io/badge/Bootstrapap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-          </div>
-    </div>
-
-
-<div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📚 Tech Stacks </h2> <br>
-    <div style="margin: 0 auto; text-align: center;" align= "center">
-          <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
-          <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=Thymeleaf&logoColor=white">
-          <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white">
-          <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=JUnit5&logoColor=white">
-          <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white">
-          <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white">
-          <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-          </div>
-
-
-  <div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tools </h2> <br>
-    <div style="margin: 0 auto; text-align: center;" align= "center">
-          <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/>
-          </div>
-    </div>
-
-
-  <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center">
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&layout=compact&bg_color=180,000000,&title_color=000000&text_color=000000"
           /> </div>
@@ -63,14 +71,12 @@
 
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📕 Latest Blog Posts </h2>
-    <div style="display: flex; flex-direction: column; align-items: center; margin: 20px auto;">
 </div>
 
-
+<!-- BLOG-POST-LIST:START -->
 - [[LLM Deep Dive #02] 토큰화(Tokenization) : BPE, 임베딩 및 신경망 가중치의 이해](https://annovation.tistory.com/590)
 - [[LLM Deep Dive #01] 사전학습 데이터(Pretraining Data)의 개념과 전처리 과정](https://annovation.tistory.com/589)
 - [[정신의학과 인공지능(AI)] 정신질환의 진단부터 치료, 예측, 그리고 미래까지](https://annovation.tistory.com/585)
 - [[chatbot] plan-it 프로젝트 챗봇 초기 구조](https://annovation.tistory.com/584)
 - [[리팩토링] Spring AI 1.0.0-M6 &rarr; 1.1.8 업그레이드](https://annovation.tistory.com/579)
-
-</div>
+<!-- BLOG-POST-LIST:END -->
