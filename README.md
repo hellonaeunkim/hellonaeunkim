@@ -93,21 +93,9 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 <br>
 
-<div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&layout=compact&bg_color=180,000000,&title_color=000000&text_color=000000"
-          /> </div>
-    </div>
+<h2 align="center">🏅 Stats</h2>
 
-<br>
-
-<div align= "center">
-<h2>🐰 GitAnimals</h2>
-<a href="https://github.com/devxb/gitanimals">
-<img
-  src="https://render.gitanimals.org/farms/hellonaeunkim"
-  width="600"
-  height="300"
-/>
-</a>
- </div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&amp;layout=compact&amp;hide_border=true&amp;card_width=400" width="400" height="200" alt="Most Used Languages">
+  <a href="https://github.com/devxb/gitanimals"><img src="https://render.gitanimals.org/farms/hellonaeunkim" width="400" height="200" alt="GitAnimals"></a>
+</p>
