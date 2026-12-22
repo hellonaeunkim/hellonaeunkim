@@ -8,7 +8,18 @@
 </a>
  </div>
 
+<h2 align="center">Building technology with empathy</h2>
+<p align="center"><strong>사람의 마음을 이해하고, 기술로 더 나은 일상을 만들고 싶은 개발자 김나은입니다.</strong></p>
+<p>🌱 심리상담을 공부했던 경험을 바탕으로 백엔드와 AI 기술을 활용한 <b>정서적 지원 서비스</b>에 관심을 가지고 있습니다.</p>
+<p>💭 사람의 감정과 행동을 이해하는 데 관심이 있으며, 이를 기술로 풀어내는 방법을 고민합니다.</p>
+<p>💻 <b>Java와 Spring Boot</b>를 기반으로 안정적이고 효율적인 백엔드 서비스를 개발하며, 최근에는 AI를 활용한 개인 맞춤형 서비스로 관심 영역을 넓혀가고 있습니다.</p>
+<p align="center">기술을 통해 누군가의 일상에 작은 위로와 긍정적인 변화를 더하고 싶습니다. ♡</p>
+
 <h2 align="center">🚀 Projects</h2>
+
+### ☁️ Mental Wellness `구상 중`
+
+---
 
 ### 📦 HubEleven
 
