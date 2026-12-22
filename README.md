@@ -24,6 +24,8 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 </details>
 
+`Java` `Spring Boot` `Spring Data JPA` `Redis` `Redisson`
+
 <a href="https://github.com/hellonaeunkim/hub-eleven/blob/dev/product/load-test/README.md">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/566">Blog ↗</a>
 
 ---
@@ -42,6 +44,8 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 </details>
 
+`Java` `Spring Boot` `Spring Data JPA` `MySQL` `Spring AI`
+
 <a href="https://github.com/hellonaeunkim/plan-it/tree/develop/docs/ai-chatbot">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/584">Blog ↗</a>
 
 ---
@@ -54,14 +58,16 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 - <b>하네스 엔지니어링</b> : Codex로 구현하기 전에 작업 범위와 테스트 조건을 정하고 실행 계획 검토
 - <b>Bulk Update</b> : 상위 문서와 하위 문서의 삭제 상태를 UPDATE 한 번으로 일괄 변경
 
+`Java` `Spring Boot` `MySQL` `H2` `Codex`
+
 <a href="https://github.com/jho951/service-editor/tree/main/docs">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/545">Blog ↗</a>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-- <b>Languages</b> Java, Python, Kotlin
-- <b>Backend &amp; Infra</b> Spring Boot, Docker
-- <b>Data Stores</b> MySQL, PostgreSQL, Redis
-- <b>Tools</b> GitHub, IntelliJ IDEA, ChatGPT, Claude
+- <b>Languages</b> : Java, Python, Kotlin
+- <b>Backend &amp; Infra</b> : Spring Boot, Docker
+- <b>Data Stores</b> : MySQL, PostgreSQL, Redis
+- <b>Tools</b> : GitHub, IntelliJ IDEA, ChatGPT, Claude
 
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center">
