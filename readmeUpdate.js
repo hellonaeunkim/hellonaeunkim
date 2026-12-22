@@ -19,9 +19,10 @@ const posts = feed.items.slice(0, 5).map(({ title, link }) => {
     if (url.origin !== 'https://annovation.tistory.com' || !title?.trim()) {
         throw new Error('블로그 제목 또는 주소가 올바르지 않습니다.');
     }
-    const label = title.trim().replace(/\s+/g, ' ').replace(/</g, '&lt;')
-        .replace(/[\\[\]*_`]/g, '\\$&');
-    return `- [${label}](<${url.href}>)`;
+    const label = title.trim().replace(/\s+/g, ' ')
+        .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+    const href = url.href.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+    return `<p align="center">• <a href="${href}">${label}</a></p>`;
 });
 if (!posts.length) throw new Error('RSS에 글이 없어 기존 목록을 유지합니다.');
 
