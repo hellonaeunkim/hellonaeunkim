@@ -15,6 +15,8 @@
 <p>💻 <b>Java와 Spring Boot</b>를 기반으로 안정적이고 효율적인 백엔드 서비스를 개발하며, 최근에는 AI를 활용한 개인 맞춤형 서비스로 관심 영역을 넓혀가고 있습니다.</p>
 <p align="center">기술을 통해 누군가의 일상에 작은 위로와 긍정적인 변화를 더하고 싶습니다. ♡</p>
 
+<br>
+
 <h2 align="center">🚀 Projects</h2>
 
 ### ☁️ Mental Wellness `구상 중`
@@ -73,6 +75,8 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 <a href="https://github.com/jho951/service-editor/tree/main/docs">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/545">Blog ↗</a>
 
+<br>
+
 <h2 align="center">🛠️ Tech Stack</h2>
 
 - <b>Languages</b> : Java, Python, Kotlin
@@ -80,11 +84,15 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 - <b>Data Stores</b> : MySQL, PostgreSQL, Redis
 - <b>Tools</b> : GitHub, IntelliJ IDEA, ChatGPT, Claude
 
+<br>
+
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center">
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&layout=compact&bg_color=180,000000,&title_color=000000&text_color=000000"
           /> </div>
     </div>
+
+<br>
 
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📕 Latest Blog Posts </h2>
