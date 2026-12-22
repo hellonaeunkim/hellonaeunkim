@@ -1,13 +1,3 @@
-<div align= "center">
-<a href="https://github.com/devxb/gitanimals">
-<img
-  src="https://render.gitanimals.org/farms/hellonaeunkim"
-  width="600"
-  height="300"
-/>
-</a>
- </div>
-
 <p align="center">
   <img src="./building-with-empathy.svg" width="680" alt="Building technology with empathy">
 </p>
@@ -90,14 +80,6 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 <br>
 
 <div align= "center">
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&layout=compact&bg_color=180,000000,&title_color=000000&text_color=000000"
-          /> </div>
-    </div>
-
-<br>
-
-<div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📕 Latest Blog Posts </h2>
 </div>
 
@@ -112,3 +94,23 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 <!-- BLOG-POST-LIST:END -->
 
 </td></tr></table>
+
+<br>
+
+<div align= "center">
+    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hellonaeunkim&layout=compact&bg_color=180,000000,&title_color=000000&text_color=000000"
+          /> </div>
+    </div>
+
+<br>
+
+<div align= "center">
+<a href="https://github.com/devxb/gitanimals">
+<img
+  src="https://render.gitanimals.org/farms/hellonaeunkim"
+  width="450"
+  height="225"
+/>
+</a>
+ </div>
