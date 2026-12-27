@@ -16,13 +16,15 @@
 
 <p align="center">·　·　·</p>
 
-### 📦 HubEleven
+### 📦 HubEleven　<a href="https://github.com/hellonaeunkim/hub-eleven/blob/dev/product/load-test/README.md">GitHub ↗</a>
 
-**허브 간 배송과 상품 재고를 관리하는 물류 서비스**
+**물류센터 간 배송 경로와 상품 재고를 관리하는 물류 서비스**
 
-- <b>Redisson 분산 락</b> : 상품별 재고 차감 시 락 획득을 회당 최대 3초씩 총 3회 시도
-- <b>재고 정합성 검증</b> : 동일 상품에 차감 요청 100건을 동시에 보내 초과 판매 0건 확인
-- <b>처리량 개선</b> : 락 범위를 줄여 초당 성공 처리량 151.60건 → 166.53건(9.85% 증가)
+- 같은 상품의 재고 차감 요청을 순차 처리하도록 <b>Redisson 분산 락</b> 적용
+- 상품 조회와 응답 생성을 락 밖으로 옮겨 <b>초당 성공 처리량 9.85% 증가</b> (151.60건 → 166.53건)
+
+> **설계와 측정**　<a href="https://github.com/hellonaeunkim/hub-eleven/blob/dev/product/load-test/docs/scenario1-lock-refactoring.md">상품 조회와 응답 생성까지 락이 필요할까? ↗</a><br>
+> **블로그**　<a href="https://annovation.tistory.com/566">재고 API 리팩토링 (3) 동시성 처리 최적화 ↗</a><br>
 
 <details><summary>측정 조건</summary>
 
@@ -32,17 +34,17 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 `Java` `Spring Boot` `Spring Data JPA` `Redis` `Redisson`
 
-<a href="https://github.com/hellonaeunkim/hub-eleven/blob/dev/product/load-test/README.md">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/566">Blog ↗</a>
-
 <p align="center">·　·　·</p>
 
-### ✈️ Plan-it
+### ✈️ Plan-it　<a href="https://github.com/hellonaeunkim/plan-it/tree/develop/docs/ai-chatbot">GitHub ↗</a>
 
-**여행 일정을 짜고 내 일정에 대해 질문할 수 있는 서비스**
+**여행 일정을 계획하고 공유하며, AI에게 내 일정에 맞는 여행 코스를 물어볼 수 있는 서비스**
 
-- <b>LLM 여행 챗봇</b> : DB에서 조회한 사용자 일정과 대화 기록을 프롬프트에 주입
-- <b>컨텍스트 제한</b> : 6번째 입력량이 첫 요청의 1.98배로 늘어 가까운 일정 3개와 최근 대화 3턴만 전달
-- <b>입력 토큰 절감</b> : 컨텍스트 제한과 답변 규칙 조정으로 11,551개 → 9,712개(15.92% 감소)
+- 여행 일정과 방문 장소를 관리하는 API 및 사용자 일정을 참고하는 <b>Spring AI 챗봇</b> 개발
+- 가까운 일정 3개와 최근 대화 3턴만 전달하고 답변 규칙을 조정해 <b>입력 토큰 15.92% 절감</b> (11,551개 → 9,712개)
+
+> **평가 결과**　<a href="https://github.com/hellonaeunkim/plan-it/blob/develop/docs/ai-chatbot/evaluation/summary.md">일정과 대화 범위를 줄이면 입력 토큰은 얼마나 줄어들까? ↗</a><br>
+> **블로그**　<a href="https://annovation.tistory.com/584">Plan-it 챗봇 초기 구조 ↗</a><br>
 
 <details><summary>측정 조건</summary>
 
@@ -52,21 +54,21 @@ k6 부하 테스트 기준 · 가상 사용자 200명, 60초간 변경 전후 �
 
 `Java` `Spring Boot` `Spring Data JPA` `MySQL` `Spring AI`
 
-<a href="https://github.com/hellonaeunkim/plan-it/tree/develop/docs/ai-chatbot">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/584">Blog ↗</a>
-
 <p align="center">·　·　·</p>
 
-### 🧩 Block-server
+### 🧩 Block-server　<a href="https://github.com/jho951/service-editor/tree/main/docs">GitHub ↗</a>
 
-**블록 단위로 문서를 편집하는 협업 서비스**
+**블록 단위로 문서를 편집하고 하위 문서를 계층별로 정리하는 협업 서비스**
 
-- <b>버전 기반 동시성 제어</b> : 편집 요청의 버전과 현재 문서 버전이 다르면 409 Conflict 반환
-- <b>하네스 엔지니어링</b> : Codex로 구현하기 전에 작업 범위와 테스트 조건을 정하고 실행 계획 검토
-- <b>Bulk Update</b> : 상위 문서와 하위 문서의 삭제 상태를 UPDATE 한 번으로 일괄 변경
+- 문서 삭제와 복구 시 하위 블록을 일괄 처리해도 <b>문서 버전이 한 번만 증가</b>하도록 수정
+- <b>하네스 엔지니어링</b> 지침에 따라 Codex의 작업 범위와 테스트 조건을 정하고 변경 과정과 검증 결과를 기록
+
+> **구현 기록**　<a href="https://github.com/jho951/service-editor/blob/6401fe3079f8c09ca4eb2e01a22fe5662b356c3c/prompts/worklog/2026-03/2026-03-25-document-version-concurrency.md?plain=1#L35-L48">휴지통 이동·복구 시 문서 버전 중복 갱신 방지와 테스트 ↗</a><br>
+> **블로그**　<a href="https://annovation.tistory.com/545">Block-server 프로젝트 구조와 AI 작업 로그 관리 ↗</a><br>
+
+<details><summary>검증 방법</summary>일반 편집과 휴지통 이동·복구 시 문서 버전이 어떻게 바뀌는지 서비스 테스트와 API 통합 테스트로 확인했습니다.</details>
 
 `Java` `Spring Boot` `MySQL` `H2` `Codex`
-
-<a href="https://github.com/jho951/service-editor/tree/main/docs">GitHub ↗</a>　·　<a href="https://annovation.tistory.com/545">Blog ↗</a>
 
 <br>
 
